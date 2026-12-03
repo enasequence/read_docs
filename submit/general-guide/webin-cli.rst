@@ -314,7 +314,6 @@ Sequence based submission support the following formats:
 
 The following additional formats are supported for `genome assembly submissions <../assembly>`__:
 
--  AGP: Sequences in `AGP format <https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/>`__
 -  CHROMOSOME_LIST: list of chromosomes
 -  UNLOCALISED_LIST: list of unlocalised sequences
 
