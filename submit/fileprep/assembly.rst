@@ -30,6 +30,12 @@ You can use the below file formats to submit genome assemblies. Follow the links
 - `Chromosome List File`_: Must be provided when the submission contains assembled chromosomes
 - `Unlocalised List File`_: Should be provided when the submission contains chromosomes with unlocalised sequences
 
+.. note::
+
+   FASTA files can now alternatively also be submitted with structured JSON headers.
+   For complete formatting requirements and examples, see
+   :ref:`FASTA Format and Header Requirements <submitted-fasta-header-format>`.
+
 Please note that all data files must be compressed with GZIP.
 
 Some additional information is provided in the appendices:
