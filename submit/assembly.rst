@@ -97,6 +97,12 @@ The set of files required for genome assembly submissions are listed in the foll
 |                    |                                          | assembled to form each chromosome   |
 +--------------------+------------------------------------------+-------------------------------------+
 
+.. note::
+
+   FASTA files can now alternatively also be submitted with structured JSON headers.
+   For complete formatting requirements and examples, see
+   :ref:`FASTA File Format <submitted-fasta-header-format>`.
+
 
 Accessions
 ==========
