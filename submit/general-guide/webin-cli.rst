@@ -306,6 +306,12 @@ Sequence based submission support the following formats:
 -  FASTA: Sequences in fasta format
 -  FLATFILE: Sequences in EMBL-Bank flat file format
 
+.. note::
+
+   FASTA files can now alternatively also be submitted with structured JSON headers.
+   For complete formatting requirements and examples, see
+   :ref:`FASTA File Format <submitted-fasta-header-format>`.
+
 The following additional formats are supported for `genome assembly submissions <../assembly>`__:
 
 -  AGP: Sequences in `AGP format <https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/>`__
