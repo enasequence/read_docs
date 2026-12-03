@@ -1,8 +1,8 @@
 .. _submitted-fasta-header-format:
 
-====================================
-FASTA Format and Header Requirements
-====================================
+=================
+FASTA File Format
+=================
 
 This guide describes structured headers in FASTA files submitted to ENA for
 genome and transcriptome assemblies. The header records metadata for each
