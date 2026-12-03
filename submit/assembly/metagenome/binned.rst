@@ -118,6 +118,12 @@ A binned metagenome assembly submission consists of the following files:
 - 1 manifest file
 - 1 fasta file
 
+.. note::
+
+   FASTA files can now alternatively also be submitted with structured JSON headers.
+   For complete formatting requirements and examples, see
+   :ref:`FASTA File Format <submitted-fasta-header-format>`.
+
 Manifest file
 -------------
 
