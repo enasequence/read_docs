@@ -65,6 +65,12 @@ A transcriptome assembly submission consists of the following files:
 - 1 manifest file
 - 1 FASTA file OR 1 `flat file <../fileprep/assembly.html#flat-file>`_
 
+.. note::
+
+   FASTA files can now alternatively also be submitted with structured JSON headers.
+   For complete formatting requirements and examples, see
+   :ref:`FASTA File Format <submitted-fasta-header-format>`.
+
 Transcriptome assemblies should be of a high enough quality to fulfil the following criteria:
 
 1. They must have at least 1x coverage by primary sequence at each base. Regions of a TSA record can be assembled
@@ -182,6 +188,12 @@ Unannotated sequences should be submitted as a Fasta file.
 The sequence name is extracted from the fasta header. For example the following header contains the name 'contig1':
 
 `>contig1`
+
+.. note::
+
+   FASTA files can now alternatively also be submitted with structured JSON headers.
+   For complete formatting requirements and examples, see
+   :ref:`FASTA File Format <submitted-fasta-header-format>`.
 
 Flat file
 ---------
