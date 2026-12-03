@@ -117,6 +117,12 @@ Consists of the following files:
 - 1 manifest file
 - 1 FASTA file OR 1 `flat file <../fileprep/assembly.html#flat-file>`_
 
+.. note::
+
+   FASTA files can now alternatively also be submitted with structured JSON headers.
+   For complete formatting requirements and examples, see
+   :ref:`FASTA File Format <submitted-fasta-header-format>`.
+
 The default assumption is that an assembly is contig-level, thus if a submission comprises the sequences with no
 additional context, it is treated as a contig-level assembly
 
