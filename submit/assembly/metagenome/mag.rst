@@ -219,7 +219,6 @@ The following file name fields are supported in the manifest file:
 
 - FASTA: sequences in fasta format
 - FLATFILE: sequences in `EMBL-Bank flat file format <../../fileprep/flat-file-example.html>`_
-- AGP: sequences in `AGP format <https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/>`_
 - CHROMOSOME_LIST: list of chromosomes
 
 For example, the following manifest file represents MAG consisting of chromsomes submitted using a FASTA file and a chromsome list file:
