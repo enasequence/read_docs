@@ -140,7 +140,6 @@ Consists of the following files:
 
 - 1 manifest file
 - 1 FASTA file OR 1 `flat file <../fileprep/assembly.html#flat-file>`_
-- 0-1 `AGP files <../fileprep/assembly.html#agp-file>`_
 
 .. note::
 
@@ -150,15 +149,12 @@ Consists of the following files:
 
 This assembly level requires information on the sequences and annotation (if any).
 A scaffold is an assemblage of contigs separated by gaps of known length.
-These gaps define the scaffold, and so your submission must define them in one of two ways:
+These gaps define the scaffold, and so your submission must define them in the following way:
 
-- **Explicit Gaps:** Use an AGP file to describe how scaffolds are assembled from contigs in the sequence file
 - **Implicit Gaps:** Include gaps as runs of Ns in the sequence file and set the manifest file's MINGAPLENGTH value
   to an appropriate integer value; each run of Ns which exceeds or matches this length will result in the creation of
   a scaffold
 
-If an AGP file is included, it is not shown in our browser as part of the final assembly, but rather is consumed in
-the creation of the final sequence format.
 See an example scaffold-level assembly at: https://www.ebi.ac.uk/ena/browser/view/GCA_902705575
 
 
@@ -171,7 +167,6 @@ Consists of the following files:
 - 1 FASTA file OR 1 `flat file <../fileprep/assembly.html#flat-file>`_
 - 1 `chromosome list file <../fileprep/assembly.html#chromosome-list-file>`_
 - 0-1 `unlocalised list files <../fileprep/assembly.html#unlocalised-list-file>`_
-- 0-1 `AGP files <../fileprep/assembly.html#agp-file>`_
 
 .. note::
 
@@ -203,11 +198,10 @@ consistent between files, otherwise the system will just register your submissio
 Sequence Names
 --------------
 
-Sequences must have a unique name within the submission that is provided in the fasta, AGP or flat files.
+Sequences must have a unique name within the submission that is provided in the fasta or flat files.
 It is essential that the sequence names are unique and used consistently between files.
 
 For example, the chromosome list file must refer to the chromosome sequences using the unique sequence names.
-Similarly, an AGP file must refer to scaffolds or contigs using the unique sequence names.
 
 Manifest Files
 --------------
@@ -236,7 +230,6 @@ other file types. The available fields are as follows:
 
 - FASTA: sequences in fasta format
 - FLATFILE: sequences in `EMBL-Bank flat file format <../fileprep/flat-file-example.html>`_
-- AGP: sequences in `AGP format <https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/>`_
 - CHROMOSOME_LIST: list of chromosomes
 - UNLOCALISED_LIST: list of unlocalised sequences
 
