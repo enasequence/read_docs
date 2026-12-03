@@ -23,6 +23,7 @@ to be uploaded, and finally, how to carry out the actual upload.
 
    fileprep/reads
    fileprep/assembly
+   fileprep/fasta
    fileprep/flat-file-example
    fileprep/sequence-flatfile
    fileprep/third-party-tools
