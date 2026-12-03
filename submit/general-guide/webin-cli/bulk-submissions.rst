@@ -98,6 +98,12 @@ Examples
       The following genome-context example contains an isolate assembly and a MAG. The MAG
       also references a chromosome list.
 
+      .. note::
+
+         FASTA files can now also be submitted with structured JSON headers.
+         For complete formatting requirements and examples, see
+         :ref:`FASTA File Format <submitted-fasta-header-format>`.
+
       .. code:: none
 
          [

@@ -76,9 +76,6 @@ The set of files required for genome assembly submissions are listed in the foll
 |                    | 0-1 FASTA files                          | For unannotated assemblies          |
 |                    +------------------------------------------+-------------------------------------+
 |                    | 0-1 EMBL flat files                      | For annotated assemblies            |
-|                    +------------------------------------------+-------------------------------------+
-|                    | 0-1 AGP file                             | For scaffold instructions from      |
-|                    |                                          | contigs                             |
 +--------------------+------------------------------------------+-------------------------------------+
 | Chromosome         | 1 Manifest file                          | Defines essential metadata          |
 |                    +------------------------------------------+-------------------------------------+
@@ -91,11 +88,13 @@ The set of files required for genome assembly submissions are listed in the foll
 |                    +------------------------------------------+-------------------------------------+
 |                    | 0-1 Unlocalised list files               | For chromosomes containing          |
 |                    |                                          | unlocalised sequences               |
-|                    +------------------------------------------+-------------------------------------+
-|                    | 0-1 AGP file                             | To submit unplaced contigs and      |
-|                    |                                          | indicate which scaffolds/contigs are|
-|                    |                                          | assembled to form each chromosome   |
 +--------------------+------------------------------------------+-------------------------------------+
+
+.. note::
+
+   FASTA files can now alternatively also be submitted with structured JSON headers.
+   For complete formatting requirements and examples, see
+   :ref:`FASTA File Format <submitted-fasta-header-format>`.
 
 
 Accessions

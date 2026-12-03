@@ -319,8 +319,7 @@ for permitted values.
 
 If there are sequences that are associated with a specific chromosome, but order and orientation is unknowm, you can also add an
 `unlocalised list file <https://ena-docs.readthedocs.io/en/latest/submit/fileprep/assembly.html#unlocalised-list-file>`_ to the
-submission. Alternatively, an `AGP file <https://ena-docs.readthedocs.io/en/latest/submit/fileprep/assembly.html#agp-file>`_ may also be
-submitted to define unplaced sequences.
+submission.
 
 
 Webin-CLI submission

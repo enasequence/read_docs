@@ -118,6 +118,12 @@ Consists of the following files:
 - 1 manifest file
 - 1 FASTA file OR 1 `flat file <../fileprep/assembly.html#flat-file>`_
 
+.. note::
+
+   FASTA files can now alternatively also be submitted with structured JSON headers.
+   For complete formatting requirements and examples, see
+   :ref:`FASTA File Format <submitted-fasta-header-format>`.
+
 This assembly level only requires information on the sequences and annotation (if any).
 
 You will receive an error if less than 2 or more than 1,000,000 sequences are submitted. If your assembly is a single
@@ -134,6 +140,12 @@ Consists of the following files:
 - 1 FASTA file OR 1 `flat file <../fileprep/assembly.html#flat-file>`_
 - 1 `chromosome list file <../fileprep/assembly.html#chromosome-list-file>`_
 - 0-1 `unlocalised list files <../fileprep/assembly.html#unlocalised-list-file>`_
+
+.. note::
+
+   FASTA files can now alternatively also be submitted with structured JSON headers.
+   For complete formatting requirements and examples, see
+   :ref:`FASTA File Format <submitted-fasta-header-format>`.
 
 This assembly level allows the submission of fully assembled chromosomes (including organelles, plasmids, and viral
 segments). This requires information on the sequences and annotation (if any) and submission of a chromosome list file
@@ -178,7 +190,6 @@ The following file name fields are supported in the manifest file:
 
 - FASTA: sequences in fasta format
 - FLATFILE: sequences in `EMBL-Bank flat file format <../fileprep/flat-file-example.html>`_
-- AGP: Sequences in `AGP format <https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/>`_
 - CHROMOSOME_LIST: list of chromosomes
 
 For example, the following manifest file represents an environmental single-cell assembly consisting of contigs provided in one FASTA file:

@@ -26,9 +26,14 @@ You can use the below file formats to submit genome assemblies. Follow the links
 
 - `FASTA File`_: Unannotated assemblies should be submitted as a FASTA file
 - `Flat File`_: Annotated assemblies must be submitted as an EMBL flat file
-- `AGP File`_: The assembly of scaffolds or chromosomes from contigs can be described using an AGP file
 - `Chromosome List File`_: Must be provided when the submission contains assembled chromosomes
 - `Unlocalised List File`_: Should be provided when the submission contains chromosomes with unlocalised sequences
+
+.. note::
+
+   FASTA files can now alternatively also be submitted with structured JSON headers.
+   For complete formatting requirements and examples, see
+   :ref:`FASTA Format and Header Requirements <submitted-fasta-header-format>`.
 
 Please note that all data files must be compressed with GZIP.
 
@@ -140,19 +145,6 @@ Please read on for information on the content of the chromosome list file column
     - Chromatophore
 
 
-
-AGP File
-===========
-
-You may use an `AGP <https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/>`_ file to describe the assembly
-of scaffolds from contigs, or of chromosomes from scaffolds.
-
-AGP files can be validated using the `NCBI AGP validator <https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Validation/>`_.
-
-The AGP file can also be used to define sequences as unplaced.
-Unplaced sequences are those known to be part of the assembly, but it is unknown which chromosome they belong to.
-
-
 Unlocalised List File
 =====================
 
@@ -178,13 +170,11 @@ The unlocalised list file is a tab separated text file (USASCII7) containing the
 Appendix: Unique Sequence Names
 ===============================
 
-All sequences within one genome assembly submission must be identified by a unique sequence name provided in the FASTA,
-AGP or flat files.
+All sequences within one genome assembly submission must be identified by a unique sequence name provided in the FASTA or flat files.
 
 It is essential that the sequence names are unique and used consistently between files.
-For example, the chromosome list file must refer to the chromosome sequences being submitted in FASTA, AGP or flat files
+For example, the chromosome list file must refer to the chromosome sequences being submitted in FASTA or flat files
 using the unique entry name.
-Similarly, an AGP file must refer to scaffolds or contigs using unique entry names.
 
 FASTA
 -----
@@ -198,11 +188,6 @@ For example, the following sequence has name ``contig1``:
     >contig1
     AAACCCGGG...
 
-
-AGP
----
-
-The sequence name is extracted from the 1st (object) column.
 
 Flat Files
 ----------
