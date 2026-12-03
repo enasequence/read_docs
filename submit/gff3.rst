@@ -52,6 +52,12 @@ Submitting the underlying sequences
 Submit genome sequences separately with the ``genome`` context and a gzipped
 FASTA file. Use the ``annotation`` context for GFF3.
 
+.. note::
+
+   FASTA files can now alternatively also be submitted with structured JSON headers.
+   For complete formatting requirements and examples, see
+   :ref:`FASTA File Format <submitted-fasta-header-format>`.
+
 GFF3 submission requirements
 ----------------------------
 
