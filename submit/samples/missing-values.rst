@@ -18,43 +18,33 @@ accepted missing value reporting terms.
 INSDC Missing Value Reporting Terms
 ===================================
 
-+----------------------------+------------------------------+-----------------------------------------------+----------------------------------+---------------------------------------------------+
-| **INSDC term (top level)** | **INSDC term (lower level)** | **Definition**                                | **INSDC term (reporting level)** |  **Definition**                                   |
-+----------------------------+------------------------------+-----------------------------------------------+----------------------------------+---------------------------------------------------+
-| not applicable             |                              | | information is inappropriate to report, can | control sample                   | | Information is not applicable as the sample     |
-|                            |                              | | indicate that the standard itself fails to  |                                  | | represents a negative control sample            |
-|                            |                              | | model or represent the information          |                                  | | collected in a lab                              |
-|                            |                              | | appropriately                               +----------------------------------+---------------------------------------------------+
-|                            |                              | |                                             | sample group                     | | Information is not applicable as the sample     |
-|                            |                              | |                                             |                                  | | represents a group of samples that do not       |
-|                            |                              | |                                             |                                  | | have a single origin. E.g. for co-assembly or   |
-|                            |                              | |                                             |                                  | | transcriptome assembly.                         |
-+----------------------------+------------------------------+-----------------------------------------------+----------------------------------+---------------------------------------------------+
-| missing                    | not collected                | | information of an expected format was not   | synthetic construct              | | Information does not exist as the sample        |
-|                            |                              | | given because it has not been collected     |                                  | | represents an ab-initio synthetic construct.    |
-|                            |                              | |                                             +----------------------------------+---------------------------------------------------+
-|                            |                              | |                                             | lab stock                        | | Information was not collected as the sample     |
-|                            |                              | |                                             |                                  | | represents a cultured cell line or model        |
-|                            |                              | |                                             |                                  | | organism under long-term lab control.           |
-|                            |                              | |                                             +----------------------------------+---------------------------------------------------+
-|                            |                              | |                                             | third party data                 | | Information does not exist as the metadata      |
-|                            |                              | |                                             |                                  | | was not collected or reported in records        |
-|                            |                              | |                                             |                                  | | predating the 2023 agreement. For use in        |
-|                            |                              | |                                             |                                  | | Third Party data submissions.                   |
-|                            +------------------------------+-----------------------------------------------+----------------------------------+---------------------------------------------------+
-|                            | not provided                 | | information of an expected format was not   | data agreement established       | | Data agreements were established before the     |
-|                            |                              | | given, a value may be given at the later    | pre-2023                         | | 2023 INSDC standard and metadata can not be     |
-|                            |                              | | stage                                       |                                  | | provided. A value may be given at a later stage |
-|                            +------------------------------+-----------------------------------------------+----------------------------------+---------------------------------------------------+
-|                            | restricted access            | | information exists but can not be released  | endangered species               | | Information can not be reported as the target   |
-|                            |                              | | openly because of privacy concerns          |                                  | | organism is endangered e.g. on the IUCN red-    |
-|                            |                              | |                                             |                                  | | list                                            |
-|                            |                              | |                                             +----------------------------------+---------------------------------------------------+
-|                            |                              | |                                             | human-identifiable               | | Information can not be reported as the          |
-|                            |                              | |                                             |                                  | | metadata would make the sample human-           |
-|                            |                              | |                                             |                                  | | identifiable.                                   |
-+----------------------------+------------------------------+-----------------------------------------------+----------------------------------+---------------------------------------------------+
-
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Valid value                                  | Definition                                                                                                                                                  |
++==============================================+=============================================================================================================================================================+
+| not applicable                               | Information is inappropriate to report, can indicate that the standard itself fails to model or represent the information appropriately.                    |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| not applicable: control sample               | Information is not applicable as the sample represents a negative control sample collected in a lab.                                                        |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| not applicable: sample group                 | Information is not applicable as the sample represents a group of samples that do not have a single origin. E.g. for co-assembly or transcriptome assembly. |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| missing: not collected                       | Information of an expected format was not given because it has not been collected.                                                                          |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| missing: synthetic construct                 | Information does not exist as the sample represents an ab-initio synthetic construct.                                                                       |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| missing: lab stock                           | Information was not collected as the sample represents a cultured cell line or model organism under long-term lab control.                                  |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| missing: third party data                    | Information does not exist as the metadata was not collected or reported in records predating the 2023 agreement. For use in Third Party data submissions.  |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| missing: not provided                        | Information of an expected format was not given, a value may be given at the later stage                                                                    |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| missing: data agreement established pre-2023 | Data agreements were established before the 2023 INSDC standard and metadata can not be provided. A value may be given at a later stage.                    |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| missing: restricted access                   | Information exists but can not be released openly because of privacy concerns                                                                               |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| missing: endangered species                  | Information can not be reported as the target organism is endangered e.g. on the IUCN red-list                                                              |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| missing: human-identifiable                  | Information can not be reported as the metadata would make the sample human-identifiable.                                                                   |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 Usage of INSDC Missing Value Reporting Terms
 ============================================
