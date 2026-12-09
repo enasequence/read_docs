@@ -18,7 +18,7 @@ formats or values accepted for a field.
 ENA retains previous checklist versions so existing submissions remain valid
 when the checklist changes. If you need to correct an existing sample, follow
 the :doc:`sample update instructions </update/metadata>` and use its existing
-sample accession.
+sample accession. This will use the version of the checklist you intially submitted the sample with.
 
 Find the current checklist
 ==========================
@@ -64,3 +64,40 @@ In a submission script
 3. Run a representative submission against the Webin test service before
    sending your batch to production. Keep a copy of the checklist definition
    used to prepare the batch and record its version if available.
+
+Using a previous version of a checklist
+=======================================
+
+What version of a checklist did I use?
+--------------------------------------
+In your BioSample record it will give your the version of your checklist e.g. ERC000053:1.10 is the tenth version of the "Tree of Life Checklist".
+
+in your sample checklist just change the checklist to the exact version e.g. to ERC000053:1.9 if that is what you want and resubmit. It will validate against that checklist
+
+See a previous version of a checklist
+-------------------------------------
+
+and to see details of a particular version: 
+
+  curl -fsS 'https://www.ebi.ac.uk/biosamples/schema-store/api/v2/mongoJsonSchemas/ERC000053:1.10' | jq '.schema | fromjson'
+  ::
+
+(where jq is a very useful utility common typically on academic/R&D computers)
+
+List all previous versions of a checklist
+-----------------------------------------
+You could just step though all the version of the 'https://www.ebi.ac.uk/biosamples/schema-store/api/v2/mongoJsonSchemas/ERC000053:1.X' where X starts 1 and ascends.
+
+This is a bit geeky, but if you have a unix based terminal (MacOs, linux or even in Windows unix emulator) with a bash shell the following example ought to work. 
+You can see the versions of every checklist.
+
+In this example it sorts with new version of checklist first and this then filters for the "Tree of Life Checklist"
+
+
+  set -o pipefail
+
+  for page in {0..6}; do
+    curl -fsS "https://www.ebi.ac.uk/biosamples/schema-store/api/v2/schemas/list?page=$page" || break
+    printf '\n'
+  done | jq --unbuffered -c '.' | jq -r '._embedded.schemas | to_entries[]' | jq -r '[.value.id, .value.accession, .value.name] | @csv' | sed 's/"//g' | sort -t ',' -k1,1V | grep -i tree 
+::
