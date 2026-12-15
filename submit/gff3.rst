@@ -349,6 +349,20 @@ the manifest used to submit the underlying sequences.
 Prepare the manifest
 ~~~~~~~~~~~~~~~~~~~~
 
+The GFF3 file must be compressed before validation or submission. Use gzip
+compression with the ``.gff3.gz`` suffix, as shown in the examples below.
+Webin-CLI also accepts bzip2-compressed files with the ``.gff3.bz2`` suffix;
+uncompressed ``.gff3`` files are not accepted.
+
+For example, compress your GFF3 file with gzip:
+
+.. code-block:: bash
+
+   gzip annotation.gff3
+
+This creates ``annotation.gff3.gz``. Use the compressed file path in the
+``GFF3`` field of the manifest.
+
 Create a plain text, tab-separated manifest. Replace every value in angle
 brackets with your own value.
 
@@ -368,7 +382,7 @@ brackets with your own value.
      - Assembly: The genome assembly identifier. Targeted sequence: the INSDC
        sequence accession.
    * - ``GFF3``
-     - The GFF3 file path, for example ``annotation.gff3``.
+     - The compressed GFF3 file path, for example ``annotation.gff3.gz``.
    * - ``DESCRIPTION``
      - A description of the annotation.
 
@@ -381,7 +395,7 @@ WGS annotation manifest
    STUDY	<STUDY ACCESSION>
    ANALYSIS_TYPE	DECOUPLED_ANNOTATION
    PRIMARY_ID	<GC_ID> e.g. GCA_12345.2
-   GFF3	annotation.gff3
+   GFF3	annotation.gff3.gz
    DESCRIPTION	<ANNOTATION_DESCRIPTION>
 
 Targeted sequence annotation manifest
@@ -391,7 +405,7 @@ Targeted sequence annotation manifest
 
    NAME	<ANNOTATION_NAME>
    STUDY	<STUDY ACCESSION>
-   GFF3	annotation.gff3
+   GFF3	annotation.gff3.gz
    ANALYSIS_TYPE	DECOUPLED_ANNOTATION
    PRIMARY_ID	<INSDC_ACCESSION>
    DESCRIPTION	<ANNOTATION_DESCRIPTION>
