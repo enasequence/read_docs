@@ -20,6 +20,9 @@ same real-world sample should be represented using a single ENA sample object.
 Where multiple experiments were performed on the same sample, this should still only result in one database sample, as
 the experimental details will be logged separately.
 
+See `Sample Relationships And Groups <samples/relationships.html>`_ for guidance on virtual sample groups,
+derived and equivalent samples, host-symbiont relationships and controls.
+
 
 Checklists
 ----------
@@ -119,4 +122,5 @@ Find specific advice on registering studies using your preferred method below:
 
    samples/interactive
    samples/programmatic
+   samples/relationships
    samples/taxonomy-requests

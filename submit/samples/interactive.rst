@@ -9,6 +9,10 @@ Samples add context to the data associated with them, making your data more sear
 All samples must conform to a checklist of values which depend on the type of sample.
 The easiest way to view the available checklists is the `sample checklist portal <https://www.ebi.ac.uk/ena/browser/checklists>`_.
 
+For virtual sample groups and other sample relationships, follow the
+`sample relationship instructions <relationships.html#using-the-webin-portal>`_. Use the relevant relationship
+field if it is already included in your checklist; add a custom field only if it is absent.
+
 There are three steps to registering your sample(s) through the Webin Portal:
 
 1. Select and customise a sample checklist
