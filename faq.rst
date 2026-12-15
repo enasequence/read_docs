@@ -26,3 +26,8 @@ If your question is not answered here, contact our `helpdesk <https://www.ebi.ac
    faq/release
    faq/suppression
    faq/archive-generated-files
+
+.. toctree::
+   :maxdepth: 3
+
+   faq/downloading-data
