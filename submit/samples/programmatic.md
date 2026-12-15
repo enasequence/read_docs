@@ -89,6 +89,10 @@ Most submitters will want to use attributes that are recognised by ENA as these 
 filtering. For this purpose, it is recommended that submitters use ENA sample checklist attributes whenever possible.
 You can also use a combination of your own attributes with those recognised by ENA.
 
+For sample relationship attributes and virtual sample groups, see
+{ref}`Sample Relationships And Groups <sample-groups-programmatic>` for the relationship names, accepted accession
+formats and group metadata to include in the sample XML.
+
 ## The Sample Checklists
 
 ENA provides sample checklists which define all the mandatory and recommended attributes for specific types of samples.
