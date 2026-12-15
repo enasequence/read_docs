@@ -180,13 +180,11 @@ Two properties of the read names themselves are a frequent cause of this error:
 If you cannot tell which applies, contact the ENA `helpdesk <https://www.ebi.ac.uk/ena/browser/support>`_ with the run
 accession and ENA can check the processing logs for the specific reason the file was rejected.
 
-Correcting this is not a matter of re-uploading the file.
-The failed runs and experiments must first be cancelled, after which the corrected files can be submitted against the
-**same study and sample accessions**.
-Use new experiment and run aliases which do not clash with the cancelled submission; the file names themselves can be
-reused.
-The corrected submission will receive new run and experiment accessions.
-See `Removing and Suppressing Data <suppression.html>`_ for how to request the cancellation.
+Correct the read names in the FASTQ file, then re-upload the corrected file using the **same file name and path**
+as the original. Recalculate the MD5 checksum and update the value registered for the run.
+Uploading the corrected file triggers reprocessing automatically, as for other FASTQ validation errors.
+
+See `Updating a run file`_ for the file-replacement and checksum-update instructions.
 
 
 Why Did I Get A 'Missing File' Error?
