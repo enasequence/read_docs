@@ -88,7 +88,7 @@ However, single and paired reads are accepted as Fastq files that meet the follo
 or must end with `/1` or `/2` optionally followed by a space and a comment.
 - Read names must not exceed a length of 256 characters.    
 - The Fastq files must be compressed using gzip or bzip2.
-- The regular expression for bases is "^([ACGTNactgn.]*?)$”
+- Reads must contain only valid IUPAC nucleotide codes.
 
 Example of Fastq file containing single reads:
 
